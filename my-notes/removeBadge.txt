@@ -1,0 +1,24 @@
+Теперь причина найдена! В твоём проекте установлены Vite DevTools, которые и
+создают эту панель.
+
+файл vite.config.js
+
+Замени содержимое файла полностью на это:
+
+
+import react from '@vitejs/plugin-react'
+import { defineConfig } from 'vite'
+
+export default defineConfig({
+  plugins: [react()],
+  base: '/my-react-hw-04-images/',
+})
+
+2. Удалить пакеты DevTools
+В терминале VS Code выполни:
+npm uninstall @vitejs/devtools @vitejs/devtools-rolldown @vitejs/devtools-vite
+
+файл vite.config.js
+
+3. Перезапустить проект
+

@@ -61,7 +61,7 @@
   flex-direction: column;
   gap: 25px;
   place-content: center;
-  padding: 15px 20px 24px;
+  /* padding: 15px 20px 24px; */
   /* justify-content: flex-start; */
   /* place-items: center; */
   /* flex-grow: 1; */

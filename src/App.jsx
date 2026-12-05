@@ -1,6 +1,9 @@
 import { useState } from 'react'
 
-import { Start } from './Components'
+import { Section  } from './Components/Section/'
+
+import { ImageFinder } from './Components/ImageFinder'
+
 
 import './App.css'
 
@@ -9,16 +12,17 @@ function App() {
 
   return (
     <>
-      <section id="center">
 
-          <Start/>
-       
-      
-       
- 
+      <main id="center">
 
-      
-      </section>
+          {/* <Section title={'Boo'} children = {null}/> */}
+
+          <Section>
+              <ImageFinder />
+          </Section>
+
+      </main>
+
     </>
   )
 }
